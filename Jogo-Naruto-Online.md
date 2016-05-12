@@ -1,0 +1,5 @@
+“Naruto Online” é um jogo baseado em Naruto, um jogo online de RPG, com jutsus fantásticos e fervorosas batalhas. Inicie já a sua aventura! O jogo online de RPG mais esperado deste ano, “Naruto Online”, já iniciou a sua Beta, vem experimentar! 
+![Jogo de RPG oficial de Naruto](https://scontent-mad1-1.xx.fbcdn.net/t31.0-8/13119801_1602665833379872_4700296233543123526_o.jpg)
+Só é necessário existirem folhas dançando no vento e fogo para continuarem a arder! O [Jogo de RPG oficial de Naruto](http://naruto.oasgames.com/de/), “Naruto Online”, convida-o a vir continuar sua aventura no País do Fogo! A Guerra Mundial Ninja rebentou! Seguindo a história da animação, “Naruto Online”convida você a vir defender Konoha!
+
+Uma obra de arte transformada num jogo online de RPG de Naruto, entra já na Beta de “Naruto Online”, vem participar no jogo de uma das maiores animações de sempre! Ninjas, jutsus e uma Guerra Mundial Ninja! O melhor jogo online de RPG de Naruto é mesmo “Naruto Online”, vem jogar o significado de diversão!
