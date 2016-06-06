@@ -10,4 +10,4 @@ Segunda fase:  Do nível 23 ao 28
 Do nível 23 ao 28 são ativados vários modos de jogo importantes. Nesta fase são ativadas as funções Luta pelo Pódio, Invasão da Nove Caudas e Arena. Nesta fase há dois objetivos em que se deve concentrar. Em primeiro lugar procurar aumentar a experiência da personagem principal; em segundo lugar, lutar na Luta pelo Pódio tanto quanto possível, tentando elevar a sua posição no ranking. Assim poderá obter melhores prêmios.
 
 Terceira fase:  Acima do nível 28
-A partir do nível 28, basicamente já pode participar normalmente em todos os modos de jogo. Deve participar ativamente nos eventos do jogo e utilizar o seu tempo de jogo para aumentar a sua força.  Parabéns, já não é um novato!
+A partir do nível 28, basicamente já pode participar normalmente em todos os modos de [jogo rpg](http://naruto.oasgames.com/pt/). Deve participar ativamente nos eventos do jogo e utilizar o seu tempo de jogo para aumentar a sua força.  Parabéns, já não é um novato!
