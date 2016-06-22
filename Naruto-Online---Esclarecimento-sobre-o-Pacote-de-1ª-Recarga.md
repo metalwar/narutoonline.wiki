@@ -1,0 +1,4 @@
+Caros jogadores, queremos lembrar a todos que ao realizar a sua primeira recarga - não importando o valor - os jogadores não recebem 1118 lingotes, mas sim um pacote com itens no valor total de 1118 lingotes. Ou seja, ao realizar a primeira recarga vocês receberão o ninja Gaara, 200 mil ryos, 2 Magatamas de nível 2 e 5 Cartas de Transformação, itens que custariam 1118 lingotes caso fossem comprados. Esperamos que todos os jogadores que tenham realizado a recarga aproveitem bem o seu prêmio e tenham um bom [naruto jogo](http://naruto.oasgames.com/pt/)!
+![naruto jogo](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xtp1/t31.0-8/13458575_1622593948053727_849260834797369678_o.jpg)
+
+A morte do Terceiro Hokage, o retorno de Sasuke, o combate no Vale do Fim... viva os combates clássicos da série. Entre agora em Naruto Online e experiencie o jogo online de Naruto mais popular! 
