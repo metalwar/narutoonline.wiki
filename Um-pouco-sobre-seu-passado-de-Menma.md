@@ -1,0 +1,6 @@
+![naruto rpg online](https://scontent-grt2-1.xx.fbcdn.net/t31.0-8/13641231_1629991253980663_2348779886006754942_o.jpg)
+Menma nasceu como o filho de Minato Namikaze e Kushina Uzumaki na versão  de seu mundo. No entanto, ao contrário de [naruto rpg online](http://naruto.oasgames.com/pt/), os eventos do Ataque  Nove-Caudas em Konoha nunca ocorreram e Menma tem seus pais presentes em  sua vida. Ele teve uma infância estável cheia de amor por parte de seus  pais. Matriculou-se na Academia e se tornou um genin e depois um  chūnin. Em algum momento, o Nove Caudas Negra foi removida de Kushina e  selada dentro de Menma, que mais tarde dominou seu poder.
+
+![jogo do naruto](https://scontent-grt2-1.xx.fbcdn.net/t31.0-8/13613360_1629548334024955_6401735724704668739_o.jpg)
+
+Por razões desconhecidas, Menma tornou-se um nukenin, embora este foi  notavelmente algo bastante recente, uma vez que ambos os pais de Menma e  seus amigos não sabiam que ele havia deixado a aldeia e que Naruto  tinha tomado o lugar de Menma em Konoha. Além disso, Menma sequestrou um  shinobi com habilidades únicas, o que atraiu a atenção de outras  aldeias e elas o consideraram como um criminoso rank-S. Ele logo encontrou Tobi que lhe diz tudo sobre o seu Plano Olho da Lua e Menma concordou em ajudá-lo. A partir daí, visando o jinchūriki do seu mundo, Menma derrota Yugito Nii de sua realidade. 
