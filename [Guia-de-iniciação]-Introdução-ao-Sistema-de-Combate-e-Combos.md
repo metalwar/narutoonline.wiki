@@ -1,7 +1,7 @@
 Introdução ao Jogo Naruto Sistema de Combate
 
 Naruto online é uma fusão entre o jogo de Estratégia por turnos (TBS do inglês turn-based strategy) e o Estratégia em tempo real (RTS do inglês Real - time strategy).  Diferentemente dos jogos de estratégia por turnos normais, o qual os jogadores realizam ações em turnos alternado, em [jogo do naruto](http://naruto.oasgames.com/pt/),  os jogadores as realizam simultaneamente em um turno.
-
+![jogo do naruto](https://scontent.xx.fbcdn.net/t31.0-8/13738106_1635118976801224_1828114016421694973_o.jpg)
 
 São 4 (quatro) ações diferentes possiveis de serem realizadas:  Passivo, Perseguição,Comum e Esotérico.
 
