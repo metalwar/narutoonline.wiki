@@ -1,4 +1,4 @@
-Naruto Online é um [jogo rpg online](http://naruto.oasgames.com/pt/)! Tendo a Raposa de Nove Caudas selado nele desde pequeno, Naruto sempre se sentiu desprezado por toda a aldeia. Mesmo assim, ele nunca desistiu do seu sonho, sempre se esforçando para se tornar cada vez mais forte... Entre no jogo e se torne forte como Naruto! 
+Naruto Online é um [**Jogo rpg Online**](http://naruto.oasgames.com/pt/)! Tendo a Raposa de Nove Caudas selado nele desde pequeno, Naruto sempre se sentiu desprezado por toda a aldeia. Mesmo assim, ele nunca desistiu do seu sonho, sempre se esforçando para se tornar cada vez mais forte... Entre no jogo e se torne forte como Naruto! 
 ![jogo rpg online naruto](https://scontent.fudi1-1.fna.fbcdn.net/t31.0-8/13724982_1636048006708321_3229218834144522281_o.jpg)
 Classe : Lâmina das Trevas
 Jogador : DarkWarrior
