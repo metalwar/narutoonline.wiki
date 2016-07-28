@@ -1,0 +1,9 @@
+Centenas de ninjas e milhares de jutsus. [jogo de naruto online](http://naruto.oasgames.com/pt/), um dos MMORPGs mais esperados de 2016 está no ar. Você está esperando o quê?
+
+![jogo de naruto online](https://scontent.fudi1-2.fna.fbcdn.net/t31.0-8/13765688_1638733983106390_476999383294340738_o.jpg)
+
+A Luta pelo Pódio traz a oportunidade aos jogadores de enfrentarem muitos jogadores de todo o servidor. Aqui é possível organizar os ninjas em diferentes formações e testá-las, oferecendo um campo de teste para os vários ninjas que podem ser recrutados. Mesmo aqueles ninjas que não entram em combate por não combinarem com as habilidades do personagem principal têm uma chance de brilhar aqui. Além da formação central, onde o personagem principal se encontra, há mais 2 formações onde os demais ninjas podem ser combinados de acordo com sua habilidades.
+
+Os jogadores podem combater com outros jogadores, aprender mais sobre seus ninjas e ainda ganhar prêmios! Ao entrar na tela da Luta pelo Pódio aparecerão oponentes aleatórios. A cada dia pode-se combater até 5 vezes. Após cada combate há um período de espera até se poder combater novamente. Após cada vitória, sua posição sobe. Cada vez que o jogador quebra seu próprio recorde um prêmio é recebido. A premiação é dada em Ryos e Pontos e é calculada diariamente às 21:00. Os pontos recebidos podem ser trocados na Loja da Arena por fragmentos de ninjas raros e itens especiais.
+　　
+Naruto Online já foi lançado. A história clássica de [naruto jogo](http://naruto.oasgames.com/pt/), todos os personagens originais... Experimente o jogo RPG mais incrível e lute ao lado de Naruto para se tornar no Hokage! 
