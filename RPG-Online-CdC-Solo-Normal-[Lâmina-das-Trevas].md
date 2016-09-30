@@ -24,4 +24,4 @@ Bom pessoal, esse foi o guia, espero ter ajudado vocês.
 
 ![naruto online](https://qph.ec.quoracdn.net/main-qimg-de99736d883ac971d5f0628ab939ea9c-c?convert_to_webp=true)
 
-Os Cinco Kage se uniram, a Grande Guerra Ninja está chegando à sua fase final! Naruto Online, um jogo RPG online adaptado da série clássica já foi lançado. Este [jogo online rpg](http://naruto.oasgames.com/pt/), Naruto Online, inclui um grande número de fases e formas de desenvolvimento. Através das fases de história você voltará a viver a história de Naruto! 
+Os Cinco Kage se uniram, a Grande Guerra Ninja está chegando à sua fase final! Naruto Online, um jogo RPG online adaptado da série clássica já foi lançado. Este [Jogo Online RPG](http://naruto.oasgames.com/pt/), Naruto Online, inclui um grande número de fases e formas de desenvolvimento. Através das fases de história você voltará a viver a história de Naruto! 
